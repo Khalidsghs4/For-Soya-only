@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Special Message For My Madum SOYA Ji</title>
+    <!-- Elegant Serif Typography to match the picture -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Hind+Siliguri:wght@400;600&display=swap" rel="stylesheet">
+    
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            overflow-x: hidden;
+            position: relative;
+            font-family: 'Playfair Display', 'Hind Siliguri', serif;
+            
+            /* Background: Simulating the warm, luxury out-of-focus interior lighting from the picture */
+            background: radial-gradient(circle at 85% 50%, #edd8cb 0%, #bca598 25%, #6a5349 60%, #2f2220 100%);
+            background-attachment: fixed;
+        }
+
+        /* Ambient background overlay to mimic lighting blooms */
+        body::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background: linear-gradient(210deg, rgba(255,255,255,0.15) 0%, rgba(0,0,0,0.35) 100%);
+            pointer-events: none;
+            z-index: 1;
+        }
+
+        /* Elegantly rendered Header Title from the graphic */
+        .main-header {
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+            font-size: 2.2rem;
+            color: #d7beaf;
+            text-shadow: 0px 2px 5px rgba(0, 0, 0, 0.4);
+            margin-bottom: 30px;
+            text-align: center;
+            z-index: 5;
+            letter-spacing: 0.5px;
+            font-weight: 400;
+        }
+
+        /* Container keeping card and structural decorations layered correctly */
+        .wrapper {
+            position: relative;
+            width: 100%;
+            max-width: 580px;
+            z-index: 5;
+        }
+
+        /* Ivory Frosted Glassmorphism Card Matching the Image */
+        .card {
+            background: linear-gradient(135deg, rgba(253, 251, 247, 0.94) 0%, rgba(246, 240, 233, 0.90) 100%);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            padding: 45px 40px;
+            border-radius: 16px;
+            /* Multi-layered soft bevel shadow & subtle inner glow border */
+            border: 1px solid rgba(255, 255, 255, 0.8);
+            box-shadow: 
+                0 4px 6px rgba(0,0,0,0.06),
+                0 25px 55px rgba(36, 24, 21, 0.35),
+                inset 0 1px 0 rgba(255,255,255,0.9);
+            width: 100%;
+            text-align: center;
+            position: relative;
+            box-sizing: border-box;
+        }
+
+        /* Step Containers with Subtle Smooth Fade */
+        .step-container {
+            animation: classyFade 0.7s ease-out forwards;
+        }
+
+        @keyframes classyFade {
+            from { opacity: 0; transform: translateY(8px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .step-indicator {
+            font-size: 1rem;
+            color: #7a6a61;
+            margin-bottom: 12px;
+            font-weight: 500;
+        }
+
+        h2 {
+            color: #2b211d;
+            font-size: 1.65rem;
+            font-weight: 400;
+            line-height: 1.4;
+            margin-bottom: 35px;
+            letter-spacing: -0.3px;
+        }
+
+        /* The Custom Inset Pill Container for Text Input */
+        .input-wrapper {
+            width: 100%;
+            max-width: 380px;
+            margin: 0 auto 30px auto;
+            position: relative;
+            background: #fdfcf9;
+            /* Inner shadow combined with gold bevel stroke */
+            border: 3px solid #dacbbd;
+            border-radius: 100px;
+            box-shadow: 
+                inset 0 3px 6px rgba(110, 89, 78, 0.15),
+                0 2px 4px rgba(255, 255, 255, 0.8);
+            padding: 4px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        /* Styled Input Field mirroring the centered dots format */
+        input[type="number"] {
+            width: 100%;
+            border: none;
+            background: transparent;
+            outline: none;
+            padding: 12px;
+            font-size: 1.6rem;
+            text-align: center;
+            color: #9e7f6e;
+            letter-spacing: 8px;
+            font-family: inherit;
+        }
+
+        /* Styling placeholders to look exactly like the three metallic dots */
+        input[type="number"]::placeholder {
+            color: #cca994;
+            opacity: 1;
+            letter-spacing: 6px;
+        }
+
+        /* Hiding spinning standard arrows on numerical fields */
+        input::-webkit-outer-spin-button,
+        input::-webkit-inner-spin-button {
+            -webkit-appearance: none;
+            margin: 0;
+        }
+
+        /* Classy Dark Charcoal / Deep Bronze Pill Button */
+        button.action-btn {
+            background: linear-gradient(180deg, #3d3633 0%, #292321 100%);
+            color: #ecdcd0;
+            border: 1px solid #4a3f3b;
+            padding: 14px 50px;
+            font-family: 'Playfair Display', serif;
+            font-size: 1.15rem;
+            border-radius: 100px;
+            cursor: pointer;
+            box-shadow: 
+                0 4px 10px rgba(0, 0, 0, 0.35),
+                0 0 0 3px rgba(222, 206, 194, 0.4);
+            transition: all 0.3s ease;
+        }
+
+        button.action-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 
+                0 6px 14px rgba(0, 0, 0, 0.45),
+                0 0 0 4px rgba(222, 206, 194, 0.6);
+            background: linear-gradient(180deg, #473f3c 0%, #302927 100%);
+        }
+
+        button.action-btn:active {
+            transform: translateY(0);
+        }
+
+        /* Choices Stack for subsequent steps */
+        .choice-stack {
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+            max-width: 260px;
+            margin: 0 auto;
+        }
+
+        /* Real-time Dynamic Feedback Layout */
+        .status-msg {
+            font-size: 1.15rem;
+            margin-top: 25px;
+            font-style: italic;
+            min-height: 25px;
+            line-height: 1.5;
+        }
+        .success-text { color: #8a6d5c; font-weight: 600; }
+        .error-text { color: #a64b4b; font-weight: 600; }
+        .neutral-text { color: #574c47; }
+
+        /* Final Elegant Narrative Block Reveal */
+        .final-letter-box {
+            text-align: left;
+            background: rgba(255, 255, 255, 0.4);
+            padding: 25px;
+            border-radius: 12px;
+            font-size: 1.1rem;
+            color: #3b302a;
+            line-height: 1.7;
+            border: 1px dashed #cca994;
+            box-shadow: inset 0 0 10px rgba(0,0,0,0.02);
+            animation: classyFade 0.8s ease-out forwards;
+        }
+
+        .final-letter-box p {
+            margin-bottom: 12px;
+        }
+
+        .final-letter-box p:last-child {
+            margin-bottom: 0;
+            text-align: center;
+            font-size: 1.25rem;
+            color: #9c6d53;
+            border-top: 1px solid #dacbbd;
+            padding-top: 15px;
+            margin-top: 15px;
+            font-weight: 600;
+        }
+
+        /* 3D-Look Asset Elements placed exactly matching the picture frames */
+        .decor-asset {
+            position: absolute;
+            pointer-events: none;
+            user-select: none;
+            filter: drop-shadow(2px 5px 8px rgba(40, 30, 25, 0.35));
+        }
+
+        /* Metallic Rose Placements */
+        .rose-top-left { top: -35px; left: -35px; font-size: 4.5rem; width: 80px; height: 80px; }
+        .rose-bottom-right { bottom: -30px; right: -25px; font-size: 4.5rem; width: 80px; height: 80px; }
+        .flower-mid-left { top: 75px; left: -45px; font-size: 2.5rem; }
+        .flower-mid-right { bottom: 85px; right: -42px; font-size: 2.4rem; }
+
+        /* Pearl Clusters & Sparkles Placements */
+        .pearl-cluster-left { bottom: 60px; left: -45px; font-size: 2rem; letter-spacing: -6px; }
+        .pearl-cluster-right { top: 70px; right: -40px; font-size: 2.2rem; transform: rotate(15deg); }
+        .pearl-lone-bottom { bottom: -35px; right: 120px; font-size: 1.2rem; opacity: 0.8; }
+        .sparkle-accent { bottom: -40px; right: -80px; font-size: 2.2rem; color: #ecdcd0; opacity: 0.7; }
+
+        /* Soft background sparkles mimicking the background blur dots */
+        .bokeh-dot {
+            position: absolute;
+            background: rgba(237, 216, 203, 0.25);
+            border-radius: 50%;
+            pointer-events: none;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Soft Ambient Bokeh Dots -->
+    <div class="bokeh-dot" style="width: 8px; height: 8px; top: 12%; left: 22%;"></div>
+    <div class="bokeh-dot" style="width: 5px; height: 5px; top: 35%; left: 15%;"></div>
+    <div class="bokeh-dot" style="width: 6px; height: 6px; top: 72%; left: 28%;"></div>
+    <div class="bokeh-dot" style="width: 9px; height: 9px; top: 22%; right: 25%;"></div>
+    <div class="bokeh-dot" style="width: 5px; height: 5px; top: 50%; right: 18%;"></div>
+
+    <!-- Main Elegant Page Header -->
+    <h1 class="main-header">A Special Message For My Madum SOYA Ji</h1>
+
+    <!-- Structural Layout Wrapper -->
+    <div class="wrapper">
+        
+        <!-- Graphic Layout Accent Pieces matching the design frame perfectly -->
+        <div class="decor-asset rose-top-left">🌹</div>
+        <div class="decor-asset flower-mid-left">🌸</div>
+        <div class="decor-asset pearl-cluster-left">⚪✨</div>
+        
+        <div class="decor-asset pearl-cluster-right">✨⚪<br>⚪</div>
+        <div class="decor-asset flower-mid-right">🌸</div>
+        <div class="decor-asset rose-bottom-right">🌹</div>
+        <div class="decor-asset pearl-lone-bottom">⚪</div>
+        <div class="decor-asset sparkle-accent">✦</div>
+
+        <!-- The Primary Functional Card Interface -->
+        <div class="card">
+            
+            <!-- Step 1 Layout -->
+            <div id="step1" class="step-container">
+                <div class="step-indicator">Step 1</div>
+                <h2>Enter a number between (1-9) 🔢:</h2>
+                <div class="input-wrapper">
+                    <input type="number" id="numInput" min="1" max="9" placeholder="• • •">
+                </div>
+                <button class="action-btn" onclick="processStep1()">Submit Answer</button>
+                <p class="status-msg" id="msg1"></p>
+            </div>
+
+            <!-- Step 2 Layout (Hidden Intially) -->
+            <div id="step2" class="step-container" style="display: none;">
+                <div class="step-indicator">Step 2</div>
+                <h2>Accha good.. To tumi kemon acho? 😊</h2>
+                <div class="choice-stack">
+                    <button class="action-btn" onclick="processStep2(1)">✨ Valo</button>
+                    <button class="action-btn" onclick="processStep2(2)">🥺 Kharap</button>
+                </div>
+                <p class="status-msg" id="msg2"></p>
+            </div>
+
+            <!-- Step 3 Layout (Hidden Initially) -->
+            <div id="step3" class="step-container" style="display: none;">
+                <div class="step-indicator">Step 3</div>
+                <h2>To trpr bolo.. Tumi ki manush naki Omanush! 🤨</h2>
+                <div class="choice-stack">
+                    <button class="action-btn" onclick="processStep3(1)">🙋‍♂️ Manush</button>
+                    <button class="action-btn" onclick="processStep3(2)">🧟‍♂️ Omanush</button>
+                </div>
+                <p class="status-msg" id="msg3"></p>
+            </div>
+
+            <!-- Final Reveal Segment (Hidden Initially) -->
+            <div id="finalSegment" style="display: none;">
+                <div class="final-letter-box">
+                    <p>Shono beshi kotha na bole mit mat kore nao. karon eybr dosh tomar e chilo r tumi sorry bollei mitbe. ta chara mitbe na .</p>
+                    <p>Ami 9 ta theke bose boshe ey code likhci... tor jnne eto effort diye krci eyta...! ⏳</p>
+                    <p><strong>Ejonne chup chap 3 bar sorry bole normal jibon e ferot asho. <br><br>I love YOU ❤️</strong></p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Functional Routing Logic with Extended Timers for easy reading -->
+    <script>
+        function processStep1() {
+            const numVal = parseInt(document.getElementById('numInput').value);
+            const msg1 = document.getElementById('msg1');
+            
+            if (numVal >= 1 && numVal <= 9) {
+                msg1.className = "status-msg success-text";
+                msg1.innerHTML = "✨ Tomar name SOYA jani ami";
+                
+                setTimeout(() => {
+                    document.getElementById('step1').style.display = 'none';
+                    document.getElementById('step2').style.display = 'block';
+                }, 4000); // 4 Seconds Delay
+            } else {
+                msg1.className = "status-msg error-text";
+                msg1.innerHTML = "❌ ore shala murkho 1-9 bollam to tore....";
+            }
+        }
+
+        function processStep2(choice) {
+            const msg2 = document.getElementById('msg2');
+            msg2.className = "status-msg neutral-text";
+            
+            if (choice === 1) {
+                msg2.innerHTML = "WOW Birat valo. Amio Valo achi! 🥰";
+            } else if (choice === 2) {
+                msg2.innerHTML = "Kea ki hoyi tomar.. instai boilo ki hoyi! 📲";
+            }
+            
+            setTimeout(() => {
+                document.getElementById('step2').style.display = 'none';
+                document.getElementById('step3').style.display = 'block';
+            }, 5500); // 5.5 Seconds Delay
+        }
+
+        function processStep3(choice) {
+            const msg3 = document.getElementById('msg3');
+            msg3.className = "status-msg neutral-text";
+            
+            if (choice === 1) {
+                msg3.innerHTML = "Ok Good! Tyle sorry bolo amake. Sorry bole ey faltu jhamela mitaiye nao ! 🤝";
+            } else if (choice === 2) {
+                msg3.innerHTML = "Tui ajibon e omanush behaya beshorom belozzit theke jabi ! ! 😹";
+            }
+
+            setTimeout(() => {
+                document.getElementById('step3').style.display = 'none';
+                document.getElementById('finalSegment').style.display = 'block';
+            }, 6000); // 6 Seconds Delay
+        }
+    </script>
+</body>
+</html>
